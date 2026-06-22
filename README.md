@@ -4,6 +4,12 @@ A two-wheeled self-balancing robot using an ESP32 microcontroller. The robot use
 
 The robot is controlled wirelessly via a web interface that communicates with the ESP32 using WebSockets.
 
+<div align="center">
+  <img width="304" height="304" alt="demo_gif" src="https://github.com/user-attachments/assets/e8e98e82-e3b1-4330-b38d-4318e40e1213" />
+
+  [Demo video](https://drive.google.com/file/d/1UlCbfOZyndNYS5EZJVVjxTIb3gPuDq2X/view?usp=sharing)
+</div>
+
 ## Features
 
 - **Self-balancing:** Uses an LQR controller to automatically maintain balance.
@@ -19,7 +25,6 @@ The robot is controlled wirelessly via a web interface that communicates with th
 ## Hardware used
 
 - ESP32-DevKit 30 pins microcontroller.
-![ESP32 pinout from https://lastminuteengineers.com/esp32-pinout-reference/](img/esp32_pinout.png)
 - GY-521 MPU6050 sensor.
 - 3x 18650 bateries in series.
 - L298N dual H-bridge motor driver.
